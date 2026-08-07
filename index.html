@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPOCHS — Time, Craft &amp; Software</title>
+  <meta name="description" content="An editorial landing page exploring software, design, and the epochs that shape how we build." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">EPOCHS<span class="dot">.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#manifesto">01 Manifesto</a>
+        <a href="#timeline">02 Timeline</a>
+        <a href="#principles">03 Principles</a>
+        <a href="#contact">04 Contact</a>
+      </nav>
+      <div class="header-meta">
+        <span id="live-clock" class="mono">00:00:00</span>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+          <span class="theme-label">DARK</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-kicker mono">ISSUE 04 / AUG — SEP 2026</div>
+      <h1 class="hero-title">
+        Software is written in <em>epochs</em>, not sprints.
+      </h1>
+      <p class="hero-sub">
+        A quiet study in enduring interfaces, deliberate engineering, and the tools that outlast their hype cycles.
+      </p>
+      <div class="hero-actions">
+        <a href="#timeline" class="btn btn-primary">Explore the Epochs</a>
+        <a href="#manifesto" class="btn btn-ghost">Read Manifesto</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num mono">04</span>
+          <span class="stat-label">Distinct Eras</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num mono">12ms</span>
+          <span class="stat-label">Target Interaction</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num mono">0</span>
+          <span class="stat-label">Runtime Dependencies</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="manifesto" class="section container reveal">
+      <div class="section-head">
+        <span class="mono section-index">01 / MANIFESTO</span>
+        <h2>Built for the long now.</h2>
+      </div>
+      <div class="manifesto-grid">
+        <p class="lead">
+          Most digital products are optimized for launch week. They trade clarity for spectacle and speed for bloat.
+        </p>
+        <p>
+          We believe the best interfaces feel inevitable. They respect attention, load instantaneously, and age with grace—relying on proportion, contrast, and honest typography rather than transient visual trends.
+        </p>
+      </div>
+    </section>
+
+    <section id="timeline" class="section container reveal">
+      <div class="section-head">
+        <span class="mono section-index">02 / TIMELINE</span>
+        <h2>Four epochs of craft.</h2>
+      </div>
+
+      <div class="epochs-layout">
+        <div class="epoch-tabs" role="tablist" aria-label="Epochs">
+          <button class="epoch-tab is-active" role="tab" aria-selected="true" data-epoch="0">
+            <span class="mono">E—01</span>
+            <strong>Foundations</strong>
+          </button>
+          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="1">
+            <span class="mono">E—02</span>
+            <strong>Systems</strong>
+          </button>
+          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="2">
+            <span class="mono">E—03</span>
+            <strong>Motion</strong>
+          </button>
+          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="3">
+            <span class="mono">E—04</span>
+            <strong>Longevity</strong>
+          </button>
+        </div>
+
+        <article class="epoch-panel" id="epoch-panel" role="tabpanel">
+          <div class="epoch-meta mono" id="epoch-period">EPOCH 01 — 2023–2024</div>
+          <h3 id="epoch-title">Foundations: Strip away the noise.</h3>
+          <p id="epoch-desc">
+            Every durable system begins with restraint. Semantic markup, strict type scales, and zero-dependency primitives create a base that never rots.
+          </p>
+          <ul class="epoch-tags" id="epoch-tags">
+            <li>Semantic HTML</li>
+            <li>Fluid Type</li>
+            <li>Zero Bloat</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="principles" class="section container reveal">
+      <div class="section-head">
+        <span class="mono section-index">03 / PRINCIPLES</span>
+        <h2>How we measure quality.</h2>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <span class="mono card-num">01</span>
+          <h3>Clarity over cleverness</h3>
+          <p>Hierarchy should be obvious at a glance. If a user has to hunt for the next action, the layout failed.</p>
+        </div>
+        <div class="card">
+          <span class="mono card-num">02</span>
+          <h3>Latency is aesthetic</h3>
+          <p>A 60fps transition means nothing if the document takes three seconds to parse. Speed is the first impression.</p>
+        </div>
+        <div class="card">
+          <span class="mono card-num">03</span>
+          <h3>Tactile feedback</h3>
+          <p>Every hover, focus ring, and state change should feel physical—crisp, immediate, and intentional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <div class="cta-box">
+        <span class="mono section-index">04 / ARCHIVE &amp; CONTACT</span>
+        <h2>Start your next epoch.</h2>
+        <p>Available for select design engineering collaborations and editorial web systems.</p>
+        <a href="mailto:hello@asadullah.dev" class="btn btn-primary">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span class="mono">© 2026 EPOCHS / ASADULLAH MANSOOR</span>
+    <span class="mono">CRAFTED IN HTML, CSS &amp; JS</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
