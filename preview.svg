@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <rect width="960" height="360" rx="16" fill="#F5F3EE"/>
+  <rect x="40" y="36" width="880" height="288" rx="12" fill="#FFFFFF" stroke="#111110" stroke-opacity="0.14" stroke-width="1.5"/>
+  <text x="80" y="92" fill="#C84B31" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2">EPOCHS · TIME, CRAFT &amp; SOFTWARE</text>
+  <text x="80" y="150" fill="#111110" font-family="sans-serif" font-size="38" font-weight="700">Software is written in epochs.</text>
+  <rect x="80" y="196" width="180" height="84" rx="8" fill="#EBE7DF"/>
+  <text x="98" y="232" fill="#C84B31" font-family="ui-monospace, monospace" font-size="13">E—01</text>
+  <text x="98" y="258" fill="#111110" font-family="sans-serif" font-size="16" font-weight="600">Foundations</text>
+  <rect x="280" y="196" width="180" height="84" rx="8" fill="#EBE7DF"/>
+  <text x="298" y="232" fill="#66635C" font-family="ui-monospace, monospace" font-size="13">E—02</text>
+  <text x="298" y="258" fill="#111110" font-family="sans-serif" font-size="16" font-weight="600">Systems</text>
+  <rect x="480" y="196" width="180" height="84" rx="8" fill="#EBE7DF"/>
+  <text x="498" y="232" fill="#66635C" font-family="ui-monospace, monospace" font-size="13">E—03</text>
+  <text x="498" y="258" fill="#111110" font-family="sans-serif" font-size="16" font-weight="600">Motion</text>
+  <rect x="680" y="196" width="180" height="84" rx="8" fill="#EBE7DF"/>
+  <text x="698" y="232" fill="#66635C" font-family="ui-monospace, monospace" font-size="13">E—04</text>
+  <text x="698" y="258" fill="#111110" font-family="sans-serif" font-size="16" font-weight="600">Longevity</text>
+</svg>

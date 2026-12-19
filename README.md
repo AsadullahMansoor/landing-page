@@ -7,3 +7,5 @@ A minimalist, kinetic landing page inspired by `epochs.co`, built with semantic 
 - Interactive epoch timeline with keyboard and click navigation
 - Live local clock and subtle scroll-reveal motion
 - Zero external build dependencies
+
+![epochs-landing preview](preview.svg)
