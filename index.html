@@ -80,25 +80,58 @@
 
       <div class="epochs-layout">
         <div class="epoch-tabs" role="tablist" aria-label="Epochs">
-          <button class="epoch-tab is-active" role="tab" aria-selected="true" data-epoch="0">
+          <button
+            id="epoch-tab-0"
+            class="epoch-tab is-active"
+            role="tab"
+            aria-selected="true"
+            tabindex="0"
+            data-epoch="0"
+          >
             <span class="mono">E—01</span>
             <strong>Foundations</strong>
           </button>
-          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="1">
+          <button
+            id="epoch-tab-1"
+            class="epoch-tab"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-epoch="1"
+          >
             <span class="mono">E—02</span>
             <strong>Systems</strong>
           </button>
-          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="2">
+          <button
+            id="epoch-tab-2"
+            class="epoch-tab"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-epoch="2"
+          >
             <span class="mono">E—03</span>
             <strong>Motion</strong>
           </button>
-          <button class="epoch-tab" role="tab" aria-selected="false" data-epoch="3">
+          <button
+            id="epoch-tab-3"
+            class="epoch-tab"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-epoch="3"
+          >
             <span class="mono">E—04</span>
             <strong>Longevity</strong>
           </button>
         </div>
 
-        <article class="epoch-panel" id="epoch-panel" role="tabpanel">
+        <article
+          class="epoch-panel"
+          id="epoch-panel"
+          role="tabpanel"
+          aria-labelledby="epoch-tab-0"
+        >
           <div class="epoch-meta mono" id="epoch-period">EPOCH 01 — 2023–2024</div>
           <h3 id="epoch-title">Foundations: Strip away the noise.</h3>
           <p id="epoch-desc">
