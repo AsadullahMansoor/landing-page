@@ -39,8 +39,13 @@ function selectEpoch(index) {
     const active = i === index;
     tab.classList.toggle('is-active', active);
     tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
   });
 
+  document.getElementById('epoch-panel').setAttribute(
+    'aria-labelledby',
+    `epoch-tab-${index}`
+  );
   periodEl.textContent = data.period;
   titleEl.textContent = data.title;
   descEl.textContent = data.desc;
@@ -50,6 +55,32 @@ function selectEpoch(index) {
 tabs.forEach((tab) => {
   tab.addEventListener('click', () => {
     selectEpoch(Number(tab.dataset.epoch));
+  });
+
+  tab.addEventListener('keydown', (event) => {
+    const index = Number(tab.dataset.epoch);
+    let next;
+
+    switch (event.key) {
+      case 'ArrowRight':
+        next = (index + 1) % tabs.length;
+        break;
+      case 'ArrowLeft':
+        next = (index - 1 + tabs.length) % tabs.length;
+        break;
+      case 'Home':
+        next = 0;
+        break;
+      case 'End':
+        next = tabs.length - 1;
+        break;
+      default:
+        return;
+    }
+
+    event.preventDefault();
+    tabs[next].focus();
+    selectEpoch(next);
   });
 });
 
